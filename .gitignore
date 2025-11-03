@@ -1,0 +1,8 @@
+__pycache__/
+*.pt
+*.pth
+runs/
+.venv/
+pip-cache/
+data/*
+!data/corpus.txt
